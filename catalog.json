@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:38:59Z",
+  "generated_at": "2026-12-31T10:01:40Z",
   "owner": "tosolini",
   "categories": [
     {
@@ -55,49 +55,47 @@
   },
   "items": [
     {
-      "repo": "ahsinspector",
-      "name": "AHS Inspector",
-      "tagline": "Analizzatore offline dei log HPE Active Health System (iLO 4/5/6) con dashboard web, CLI e app desktop.",
-      "description": "AHS file Inspector from HPE ILO4/5/6",
+      "repo": "appstore",
+      "name": "Container AppStore",
+      "tagline": "App store per container: sfoglia, ispeziona e distribuisci applicazioni su Portainer e Arcane.",
+      "description": "Container AppStore Bridge",
       "status": "available",
       "status_label": "Disponibile",
       "status_tone": "ok",
-      "category": "network",
-      "category_label": "Reti & Sistemi",
+      "category": "containers",
+      "category_label": "Container",
       "featured": true,
       "order": 10,
-      "icon": "🩺",
-      "accent": "#34d399",
-      "screenshot": "https://www.tosolini.info/wp-content/uploads/2026/12/card-ahsinspector.jpg",
+      "icon": "📦",
+      "accent": "#a78bfa",
+      "screenshot": "https://www.tosolini.info/wp-content/uploads/2026/12/card-appstore.jpg",
       "highlights": [
-        "Parsing offline di file .ahs da iLO 4, 5 e 6",
-        "Health Cockpit con rilevazione dei guasti prioritari",
-        "SNMP live e AI locale opzionali, privacy-first"
+        "Import da store compatibili CasaOS e repository Git",
+        "Deploy su Portainer e Arcane",
+        "Backup, ripristino e cache management"
       ],
       "badges": [
         "Docker",
-        "Desktop",
-        "SNMP",
-        "AI locale"
+        "Portainer",
+        "Arcane"
       ],
       "language": "Python",
-      "license": "AGPL-3.0",
-      "version": "v0.2.0",
+      "license": "MIT",
+      "version": "v1.1.5",
       "topics": [
-        "ahs",
-        "hpe",
-        "hpe-ilo",
-        "server"
+        "container",
+        "docker",
+        "docker-compose"
       ],
-      "repo_url": "https://github.com/tosolini/ahsinspector",
-      "homepage": "https://tosolini.github.io/ahsinspector/",
+      "repo_url": "https://github.com/tosolini/appstore",
+      "homepage": null,
       "link_override": null,
-      "primary_url": "https://tosolini.github.io/ahsinspector/",
-      "release_url": "https://github.com/tosolini/ahsinspector/releases/tag/v0.2.0",
-      "stars": 1,
+      "primary_url": "https://github.com/tosolini/appstore",
+      "release_url": "https://github.com/tosolini/appstore/releases/tag/v1.1.5",
+      "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-31T08:43:05Z",
-      "updated_at": "2026-12-31"
+      "pushed_at": "2026-12-26T15:41:49Z",
+      "updated_at": "2026-12-26"
     },
     {
       "repo": "tradingjournal",
@@ -146,47 +144,49 @@
       "updated_at": "2026-12-28"
     },
     {
-      "repo": "appstore",
-      "name": "Container AppStore",
-      "tagline": "App store per container: sfoglia, ispeziona e distribuisci applicazioni su Portainer e Arcane.",
-      "description": "Container AppStore Bridge",
+      "repo": "ahsinspector",
+      "name": "AHS Inspector",
+      "tagline": "Analizzatore offline dei log HPE Active Health System (iLO 4/5/6) con dashboard web, CLI e app desktop.",
+      "description": "AHS file Inspector from HPE ILO4/5/6",
       "status": "available",
       "status_label": "Disponibile",
       "status_tone": "ok",
-      "category": "containers",
-      "category_label": "Container",
+      "category": "network",
+      "category_label": "Reti & Sistemi",
       "featured": true,
       "order": 30,
-      "icon": "📦",
-      "accent": "#a78bfa",
-      "screenshot": "https://www.tosolini.info/wp-content/uploads/2026/12/card-appstore.jpg",
+      "icon": "🩺",
+      "accent": "#34d399",
+      "screenshot": "https://www.tosolini.info/wp-content/uploads/2026/12/card-ahsinspector.jpg",
       "highlights": [
-        "Import da store compatibili CasaOS e repository Git",
-        "Deploy su Portainer e Arcane",
-        "Backup, ripristino e cache management"
+        "Parsing offline di file .ahs da iLO 4, 5 e 6",
+        "Health Cockpit con rilevazione dei guasti prioritari",
+        "SNMP live e AI locale opzionali, privacy-first"
       ],
       "badges": [
         "Docker",
-        "Portainer",
-        "Arcane"
+        "Desktop",
+        "SNMP",
+        "AI locale"
       ],
       "language": "Python",
-      "license": "MIT",
-      "version": "v1.1.5",
+      "license": "AGPL-3.0",
+      "version": "v0.2.0",
       "topics": [
-        "container",
-        "docker",
-        "docker-compose"
+        "ahs",
+        "hpe",
+        "hpe-ilo",
+        "server"
       ],
-      "repo_url": "https://github.com/tosolini/appstore",
-      "homepage": null,
+      "repo_url": "https://github.com/tosolini/ahsinspector",
+      "homepage": "https://tosolini.github.io/ahsinspector/",
       "link_override": null,
-      "primary_url": "https://github.com/tosolini/appstore",
-      "release_url": "https://github.com/tosolini/appstore/releases/tag/v1.1.5",
-      "stars": 0,
+      "primary_url": "https://tosolini.github.io/ahsinspector/",
+      "release_url": "https://github.com/tosolini/ahsinspector/releases/tag/v0.2.0",
+      "stars": 1,
       "archived": false,
-      "pushed_at": "2026-12-26T15:41:49Z",
-      "updated_at": "2026-12-26"
+      "pushed_at": "2026-12-31T08:43:05Z",
+      "updated_at": "2026-12-31"
     },
     {
       "repo": "escursionismo-mappe",
