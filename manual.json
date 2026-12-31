@@ -91,7 +91,7 @@
       "accent": "#4ade80",
       "screenshot": null,
       "highlights": [],
-      "badges": ["WordPress", "Gutenberg", "GPX"],
+      "badges": ["WordPress", "Gutenberg", "GPX", "REST API"],
       "license_override": null,
       "link_override": null,
       "hide": false
