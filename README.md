@@ -30,6 +30,10 @@ Campi manuali principali:
 
 Campi automatici da GitHub: `language`, `license` (SPDX), `topics`, `homepage`, `repo_url`, `version`, `release_url`, `stars`, `pushed_at`, `updated_at`.
 
+## Software dismessi
+
+Il blocco `retired` di `manual.json` (`title`, `note`, `items`) viene copiato in `catalog.json` e mostrato dal sito come lista senza link in fondo alla pagina (sempre visibile, fuori dai filtri).
+
 ## Licenza di default
 
 Se un repository non dichiara una licenza (o GitHub restituisce `NOASSERTION`) il catalogo usa `default_license` (`MIT`).
