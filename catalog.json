@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:20:45Z",
+  "generated_at": "2026-12-31T09:29:50Z",
   "owner": "tosolini",
   "categories": [
     {
@@ -192,7 +192,8 @@
       "badges": [
         "WordPress",
         "Gutenberg",
-        "GPX"
+        "GPX",
+        "REST API"
       ],
       "language": "PHP",
       "license": "GPL-2.0",
