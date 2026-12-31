@@ -142,7 +142,15 @@ def main() -> int:
         if any(i["status"] == key for i in items)
     ]
 
-    payload = {"owner": manual["owner"], "categories": categories, "statuses": statuses, "items": items}
+    retired_manual = manual.get("retired") if isinstance(manual.get("retired"), dict) else {}
+    retired_items = [str(name).strip() for name in (retired_manual.get("items") or []) if str(name).strip()]
+    retired = {
+        "title": retired_manual.get("title") or "Software dismessi",
+        "note": retired_manual.get("note") or "",
+        "items": retired_items,
+    }
+
+    payload = {"owner": manual["owner"], "categories": categories, "statuses": statuses, "retired": retired, "items": items}
 
     previous = None
     if CATALOG_PATH.exists():

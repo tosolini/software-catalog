@@ -15,6 +15,21 @@
     "web": "Web & CMS",
     "pa": "PA & Appalti"
   },
+  "retired": {
+    "title": "Software dismessi / non più manutenzionati",
+    "note": "Progetti realizzati nel corso degli anni e oggi non più mantenuti.",
+    "items": [
+      "Another G.O.D.",
+      "B2BSuite per OsCommerce",
+      "Partita IVA e controllo VIES per OsCommerce",
+      "Codice Fiscale per OsCommerce",
+      "Gateway pagamento SETEFI per OsCommerce",
+      "Gateway pagamento e-Consel per OsCommerce",
+      "Gateway pagamento Argentea per OsCommerce",
+      "Mospray (ticket system) per Mambo/Joomla 1.0",
+      "MamboPOP3 client posta per Mambo 4.5"
+    ]
+  },
   "items": [
     {
       "repo": "ahsinspector",
