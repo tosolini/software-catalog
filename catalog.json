@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:01:40Z",
+  "generated_at": "2027-01-01T05:20:35Z",
   "owner": "tosolini",
   "categories": [
     {
@@ -412,8 +412,8 @@
       "release_url": "https://github.com/tosolini/revisioneprezzi/releases/tag/v1.3.0",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-28T08:01:31Z",
-      "updated_at": "2026-12-28"
+      "pushed_at": "2027-01-01T03:09:13Z",
+      "updated_at": "2027-01-01"
     },
     {
       "repo": "bknd_imagezoom",
